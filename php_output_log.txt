@@ -1,0 +1,125 @@
+
+    2025-08-11T13:02:15+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:07:18+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:13:52+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:01+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:03+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:05+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:11+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:33+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:34+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:27:48+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:40:05+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:46:04+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:46:05+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:46:37+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T13:46:39+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T14:04:58+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T14:05:00+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T14:05:02+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T15:46:20+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T15:48:39+05:30 Output:
+<br />
+<b>Notice</b>:  session_start(): Ignoring session_start() because a session is already active in <b>C:\xampp\htdocs\giftcard\ajax.php</b> on line <b>2</b><br />
+
+    
+
+2025-08-11T15:51:53+05:30 Output:
+
+    
+

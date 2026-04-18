@@ -1,0 +1,240 @@
+2025-09-08 13:03:40 | rugift_token
+Request: {"url":"https:\/\/uat.api.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: lyiiLr2mplKCep6GTz4mF7jGkpwXQTIvqIRuwzti+SU="],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@552588\"}","auth":"RGID00588638:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU3MzE2ODIwLCJqdGkiOiI3MjliNGJkNy0wMjFlLTQxODYtYjBmNS00ZDIzMmVkNjI5YzIiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNTg4NjM4IiwibmJmIjoxNzU3MzE2ODIwLCJjc3JmIjoiNmM3YjdiMDktODg5ZS00ZmJkLWFiYTMtMWY4MTAxYjE5NTk5IiwiZXhwIjoxNzU3MzYwMDIwfQ.Jy3fAxGCpEAAGhVk6NvT06uAd93CBSvj545A3lrz8jQ"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-12 11:36:58 | rugift_token
+Request: {"url":"https:\/\/uat.api.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: lyiiLr2mplKCep6GTz4mF7jGkpwXQTIvqIRuwzti+SU="],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@552588\"}","auth":"RGID00588638:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU3NjY5ODE5LCJqdGkiOiJmNThhOTliNy04NjFjLTQ5YzgtYjQ0MC1mOWZlMDU5OTRhNTciLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNTg4NjM4IiwibmJmIjoxNzU3NjY5ODE5LCJjc3JmIjoiYzA3NmM2ODUtOWYyNS00MTk0LTlhMzAtODE0YjQ5ZjAyNDI5IiwiZXhwIjoxNzU3NzEzMDE5fQ.dquM_-uTCJQ2yALZk2D65QeH_XxRWILBu_LdITJMkYM"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-12 13:18:18 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"Internal Server Error.","success":false}
+
+HTTP Code: 500
+-----------------------------
+2025-09-12 13:19:26 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"Internal Server Error.","success":false}
+
+HTTP Code: 500
+-----------------------------
+2025-09-15 09:52:17 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"Internal Server Error.","success":false}
+
+HTTP Code: 500
+-----------------------------
+2025-09-16 09:34:33 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"Internal Server Error.","success":false}
+
+HTTP Code: 500
+-----------------------------
+2025-09-16 09:43:48 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"Internal Server Error.","success":false}
+
+HTTP Code: 500
+-----------------------------
+2025-09-16 12:20:18 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"Internal Server Error.","success":false}
+
+HTTP Code: 500
+-----------------------------
+2025-09-16 12:42:32 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-16 12:47:08 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-16 12:51:22 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4MDE5ODgyLCJqdGkiOiI3OTJjZmMwZC0yNjQxLTRlOTctOWMxNC05NjM4ZDI2YWQ2ZWEiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4MDE5ODgyLCJjc3JmIjoiZDY3ZDgxNTMtNWE5My00YzcwLWJmMGUtNzAwN2I5MWRjMzZiIiwiZXhwIjoxNzU4MDYzMDgyfQ.-nrvLzc6qpH1puuxrJ42hZ3W89BUskvHFKi2QPbQp50"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-18 14:35:03 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-18 14:35:08 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-18 14:39:46 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4MTk5MTg2LCJqdGkiOiI2NzJlMzJjNS1jYzdlLTQzNDktYTIzMS01YTEyZTE1MzI1NWIiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4MTk5MTg2LCJjc3JmIjoiNTcwMDUzMjUtNDEwYS00MDliLTk4MDMtNjVjNWUwZDA1ZDM5IiwiZXhwIjoxNzU4MjQyMzg2fQ.Sn_IUaucVWLbFA7fW52KWk2lABNxPjU_17vIOKsd-Ms"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-19 10:01:33 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4MjY4ODk0LCJqdGkiOiI2NzQ1NjI4YS1mMmFhLTQzMTAtODk4YS03NTdiZjJhY2U5ZjYiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4MjY4ODk0LCJjc3JmIjoiYzUwNmExNGEtM2ZlZC00NzAzLWJmNWItNWNhMzIyYjdjMTdmIiwiZXhwIjoxNzU4MzEyMDk0fQ.m657qyOoOlIWCrLzRNfleWchY7hHn16sMf8yHYRnCdw"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-20 09:43:14 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4MzU0MTk0LCJqdGkiOiI3MThiZGU2NS1lNWZhLTQ2YTYtYWZhMC01NzdhOWEzMTFhMDYiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4MzU0MTk0LCJjc3JmIjoiMzlkZjY2ZGUtZDFkZi00Mjg3LWFhZWItNDUyNDNhMTVjZDdhIiwiZXhwIjoxNzU4Mzk3Mzk0fQ.dfnJQ7biRZPgGDnLC3SYFNR4SA9mMqPxeCtL143qSDE"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-22 17:49:21 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4NTQzNTYyLCJqdGkiOiI2NWZjZThmYy05N2RkLTQxMjItODY4Yy0xYzcxYWI5NGU3Y2IiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4NTQzNTYyLCJjc3JmIjoiNjU3ODQxMmQtZGFmMC00NzlkLWFmZTQtNGMyYjNiNWVlYjI2IiwiZXhwIjoxNzU4NTg2NzYyfQ.G0QbrEhA2hNhKtMAX55Pw41q27pSG5Ga2Z0nhVPIWfk"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-23 17:16:01 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-23 17:16:12 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-23 21:08:44 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-25 09:25:00 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-25 09:25:07 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-25 09:25:25 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-25 09:28:57 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4NzcyNzM5LCJqdGkiOiIwN2NlY2MxMS03NGYxLTQ1YjItOTJmMC0xOGFlM2EyYmIzYWIiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4NzcyNzM5LCJjc3JmIjoiMmU3ZWEzZmUtYTlkZC00ZWE4LWJiNjUtYzUxNDA1YmJlNWU5IiwiZXhwIjoxNzU4ODE1OTM5fQ.rd3sMCpVCxNCisZZ_Tl19oroBKEsURWyhNo5uW3HNu0"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:47:57 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4Nzc3NDc5LCJqdGkiOiJkNDcxOGYzMy0wNTIxLTQ4M2YtOWRmZi0xZDZiNjAxY2Q3M2QiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4Nzc3NDc5LCJjc3JmIjoiNGFiNjcwOTUtYTZiMS00NTlkLTgzMjQtNzEwYWI1OWZkZDkwIiwiZXhwIjoxNzU4ODIwNjc5fQ.6qANz3xeAVNpgrHSJS4dByM2zHaGfRSX4Vn5RXT8P0w"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-27 09:56:47 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-27 09:57:41 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-27 09:57:46 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-27 10:00:34 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU4OTQ3NDM0LCJqdGkiOiI5YjdkMDdkMy1lYzc1LTQxZWQtYjBmYi0yMDVkZDIxMDQwMjUiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU4OTQ3NDM0LCJjc3JmIjoiZmQwOTY4OWUtYWUxMi00MjEwLTg5Y2UtNTU1Nzk0MmQ3YTcyIiwiZXhwIjoxNzU4OTkwNjM0fQ.kwuO6JapGhWfW1U2dMBNKcxrb-sEEiidZVINxvlBGJg"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 12:44:18 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 12:44:28 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 12:45:40 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU5MTMwMTQyLCJqdGkiOiIwYzVmY2JlYy0wMWI1LTRmNjctOGI5MC0wOWI1Yjk3OTk0NmMiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU5MTMwMTQyLCJjc3JmIjoiZWNlMDk4OTktMDU2My00M2NmLThlZjQtMDFkZDcyZTg2YjU1IiwiZXhwIjoxNzU5MTczMzQyfQ.O5mipo3aisjtz_I8bSSHOaHJE8Y_sVVU7tIOD3lgJqM"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 13:59:31 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU5MTM0NTc0LCJqdGkiOiI5MmEyY2Q2OC05ZDgxLTQ0YTktYTlhZC1mYzkxM2EwZTJiMzUiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU5MTM0NTc0LCJjc3JmIjoiMGM2ODM2OTMtZDUyNS00YTUwLThmZjMtYzU0ZTg3MTQ2NjZlIiwiZXhwIjoxNzU5MTc3Nzc0fQ.q7PCDr7Ts9l66EaMSQ511Y4Fx83eKtQPdgNvr_FfVoY"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 15:45:53 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 15:46:03 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 15:47:30 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 15:47:35 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 15:47:46 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 15:47:51 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"error":"IP Not Whitelisted","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 15:51:24 | rugift_token
+Request: {"url":"https:\/\/api.business.rugift.in\/api\/v1\/rg\/token","headers":["Content-Type: application\/json","x-api-key: 23e2900dce592c8a18481a1977f38bd6a2754dbb690a2e02"],"body":"{\"client_id\":\"hawkeyepaymentssolutionsllp@144846\"}","auth":"RGID00403539:Virendra@2050"}
+Response: {"data":{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmcmVzaCI6dHJ1ZSwiaWF0IjoxNzU5MTQxMjg2LCJqdGkiOiIzMDJjOWM0My00NWE4LTRlZGYtYjU2Ni01NDFkNTQ2MWM5NmYiLCJ0eXBlIjoiYWNjZXNzIiwic3ViIjoiUkdJRDAwNDAzNTM5IiwibmJmIjoxNzU5MTQxMjg2LCJjc3JmIjoiOWEzMTcwZWEtOTJjNy00ZWU5LWFkNzktYzI1MGNlZTY4ZDVmIiwiZXhwIjoxNzU5MTg0NDg2fQ.a9iterEwFoRUve4-hmkf-5IPQhrwcJNGGFb3WkPp5F0"},"message":"Token generated successfully","status":200}
+
+HTTP Code: 200
+-----------------------------

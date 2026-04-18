@@ -1,0 +1,131 @@
+HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195757548,"created_at":"2025-08-11T12:27:54+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T12:27:54+05:30","order_id":"ORD_1754895472","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754895472","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_FR6q5XAH7ehUxA-ZYvXWeI9aX6_9kSyVjDUn7GDrS6l-K8JL5zJoRsmkiB0N6wpcQMIXr8YLJr6KjhHO21MW9vwvsub1qkZyeiLGe4LxT3yyXrNQEiaqBM7nJkg7Tgpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754895472/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754895472/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754895472/settlements"},"terminal_data":null}
+
+2025-08-11T13:02:15+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195758530,"created_at":"2025-08-11T13:02:15+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:02:15+05:30","order_id":"ORD_1754897533","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754897533","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_yPySPtJBs7-HoAXPg_400N3KqP5_XV0Fwe6KpTvLwlQnpXLQJ2XyDVvtOn28SKWPRIdDHoSI6F58zAf4nA9YbwiUalhT_7X2WCfNvoWEqV3UiHVflvODoZhrw_Vu6wpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754897533/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754897533/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754897533/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:07:18+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195758693,"created_at":"2025-08-11T13:07:19+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:07:19+05:30","order_id":"ORD_1754897836","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754897836","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_wq6CdCT35AEnm723bYeaOb41SZ0AcEibPXnxl5bpirfXMSwXTRqOw9u1bFhHYih5Y0zkzSsyIQLBuAZIP1O2AqhlxR4qRSxglb9hLhoZq7-jSgd8UiRGCyZCqeGL3Apaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754897836/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754897836/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754897836/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:13:52+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195758958,"created_at":"2025-08-11T13:13:53+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:13:53+05:30","order_id":"ORD_1754898230","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754898230","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_Id2vWxpWrmLLr-rsRclI4Fu9u1XT5SGYMM8tOLCV2Ul2V3INjXbDgInia9UP6AcFnkp7AC2WtS8zBtVmiELI7ITDspLYO6OOqyTL15XMrlcfy714Ltn2AZFkt1SRmwpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754898230/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754898230/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754898230/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:01+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759177,"created_at":"2025-08-11T13:27:03+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:03+05:30","order_id":"ORD_1754899019","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899019","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_cQPmmA9s_HjpDhoBe41vltXA1s4GIKghpo31HDlfrNIsuwyk2kKEgcx6IxJVnUnAqL-GrGtGLEbo5r9MhLq5M6QCIXyiZTxzbs-wrD-XWXubhY8_l7Rdd75hCkF6kApaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899019/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899019/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899019/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:03+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759181,"created_at":"2025-08-11T13:27:05+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:05+05:30","order_id":"ORD_1754899022","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899022","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_fFQ-lGRvPdDCXzHaK3pAPbCG0IYL3DPHiP8t4qBHxaSUbrgReJNkQFjBeacrYLsPAy60Xh98Zj5sd6UcU8WaJASfOe6ZHKnoZRN5CJ6KcaHiC4GMg4jz3ivSFN0DJgpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899022/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899022/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899022/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:05+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759184,"created_at":"2025-08-11T13:27:06+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:06+05:30","order_id":"ORD_1754899024","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899024","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_dRcH-kpyEJqGx4L_ZXVFkI1Y5_Qp8qQSJAfUbOetFx5V5Ts9d42dvGW382MlnhysFYGWyUq8XbNxH0gaWzcvpC7N0ilIeQ3Kpm61H7oAo5QqsxUTne55nbHgr0fMBQpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899024/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899024/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899024/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:11+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759190,"created_at":"2025-08-11T13:27:12+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:12+05:30","order_id":"ORD_1754899029","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899029","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_hHOxAfKSK3TAbzqag9V96WjfSqhPbHSt8v6tggutehE_g1C_-aykJl15GtLy-DQzRdGFUhEUdrEPOReRk1NbQq_NUhmWBDahdjTD-gm1kf6uSpJF9WTygww8N9Iqkgpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899029/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899029/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899029/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:33+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759207,"created_at":"2025-08-11T13:27:34+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:34+05:30","order_id":"ORD_1754899050","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899050","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_9iTdk-QUN6Cx5AcGEEkMBEiY_egq_co4apU_5uBprQzc_EAsOOoifVnAhARcT6mcy4H__XVuob4cSFUuIbI-jo8JIw6NPgfvt4aA-pNzhwaMkZeC2gMgA528237gtwpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899050/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899050/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899050/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:34+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759209,"created_at":"2025-08-11T13:27:35+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:35+05:30","order_id":"ORD_1754899053","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899053","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_3tVr6bhx_3zwByE9oDl9hBJFFEmTYpDXs4lJGHkVRPeu71fOx_RhmUdeAetgFap8efAQrdGYm9lA6907qygT89pAVj1U_DJYRcOF3NbbIrJROODpW_jj__4YDr9FjQpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899053/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899053/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899053/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:27:48+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759210,"created_at":"2025-08-11T13:27:49+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:27:49+05:30","order_id":"ORD_1754899065","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899065","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_dfgMjAvHYCupnIgATcn5x1WqUTvYi94enfCIS2QA5G2iSAEWZFSb2-DwfFGy8eS-GlkXLs0udIA522LJyyktcmyt7GCTN7H2LRWH6kCxpIsbwFpYew3We_WEzsRcQwpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899065/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899065/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899065/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:40:05+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195759750,"created_at":"2025-08-11T13:40:06+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:40:06+05:30","order_id":"ORD_1754899802","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754899802","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_vpISDbuNToCDSHanHbpKwxrTvW0zUYJraKgk6Pf340B_mOyzt457V0_6xDXCunHBm7FAG3wng2N2YDPM2skUP2SHHKQgNIqs_5Ce2V5g_Mj1oE8o0jCH2MpZzbZmYgpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899802/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899802/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754899802/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:46:04+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195760873,"created_at":"2025-08-11T13:46:05+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:46:05+05:30","order_id":"ORD_1754900162","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754900162","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_KemApwpa7GQvOU9kQW61wf8tLswNs-HMKuABje77rMdFH_uUb448K5t3sKByeoBEFXc_OXJJqijtLcexJBrsBDNYAUOOu-SBm3xYz98PtYMX8BsWdO1j_Tu_-sh0OQpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900162/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900162/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900162/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:46:05+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195760874,"created_at":"2025-08-11T13:46:06+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:46:06+05:30","order_id":"ORD_1754900164","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754900164","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_mI5w16f1J4CLVsau9UpP-bBijUTIxKYSGUV-ffdFYIVq0xfn2invKlDU7GMbc--HTVk7VfOgrfa2PEmagYHSQ37jEWhYZCBDt7d8YVZvXhHKGO0k5o3_fc4llaUDOApaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900164/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900164/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900164/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:46:37+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195760882,"created_at":"2025-08-11T13:46:39+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:46:39+05:30","order_id":"ORD_1754900196","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754900196","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_6Yzehcnx63nTz3o93AjQI2Vxc2AiPqQhr5_VLyH5bi2bR50pf_JwfESVFRy0E79sQAHindtOX62flMbZIS7ew9gZq8xXThywiI2Ta0Ab8WdJQ6H1R-JchV3pt3QDwwpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900196/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900196/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900196/settlements"},"terminal_data":null}
+
+
+2025-08-11T13:46:39+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195760883,"created_at":"2025-08-11T13:46:40+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T13:46:40+05:30","order_id":"ORD_1754900198","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754900198","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_Mt3oiRe6gxMM7vmbAjdeWLAXyVvBW9vDwjwEDTqWAX-_6GT6wYurYaaJauFHAOFGV93nCVJyV6SsNBx6CMFxwN-35dNSJGOAoa7n7c43dO-BYa9wZkg0meMFjHjy2gpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900198/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900198/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754900198/settlements"},"terminal_data":null}
+
+
+2025-08-11T14:04:58+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195761173,"created_at":"2025-08-11T14:04:59+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T14:04:59+05:30","order_id":"ORD_1754901296","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754901296","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_3II3Qhn01CbngoqagzyhxZp9TJYJBkoiPOA8J70qjLe9pLnxP9NGtGV5BBotJTA0MFk2T8DnpH5TxaacJGsncenwKGHQzrdcwjV2qiy8AI6O6MSMyQELAU4exxuH1Qpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901296/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901296/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901296/settlements"},"terminal_data":null}
+
+
+2025-08-11T14:05:00+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195761175,"created_at":"2025-08-11T14:05:01+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T14:05:01+05:30","order_id":"ORD_1754901299","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754901299","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_39G3h-MbfnIEOm_k58hO19t394fvL6mwBRTTbVqxqA8vN8RAgmzMwUO2AJldBxuBET08snDCIgzLh_niWNUaPbSF7aCeq2ydFcUiDMiGNitkY2b1XTP9KdiBD5TxnApaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901299/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901299/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901299/settlements"},"terminal_data":null}
+
+
+2025-08-11T14:05:02+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195761178,"created_at":"2025-08-11T14:05:04+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T14:05:04+05:30","order_id":"ORD_1754901301","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754901301","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_cKIMfYioQOVIj_et-_QAjTwqqKcOvhZ0-PjUA-BjYyRq6kQZAZZ9Q45b4dnvlG0dybBrv7j4H7S3iQtPPAI8TYhFavzviAOQV6LJjq0OCnxiUJooJMIGHrhAnuNfLwpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901301/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901301/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754901301/settlements"},"terminal_data":null}
+
+
+2025-08-11T15:46:20+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195764104,"created_at":"2025-08-11T15:46:22+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":475.00,"order_currency":"INR","order_expiry_time":"2025-09-10T15:46:22+05:30","order_id":"ORD_1754907378","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754907378","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_r1qRgpYCM5iZ_9ytQNh-vPiMy0WmrSTQ7R_bF3sBUbBJWwxb3tk49r2qUvjjAIBSm6GdhHt-lF-FNSxKsiugkOlAxiDv-7GJFHRUmc0yLPxVQV1gVNZ6oLS4OUQZ1wpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907378/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907378/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907378/settlements"},"terminal_data":null}
+
+
+2025-08-11T15:48:39+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195764142,"created_at":"2025-08-11T15:48:41+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":970.00,"order_currency":"INR","order_expiry_time":"2025-09-10T15:48:41+05:30","order_id":"ORD_1754907518","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754907518","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_k8Oc3r4iA_DWIS9UNkKI5LnNSq39IL5oEXS0eeiRrCYSyI7PjnDtOgkPmWKLenUh6VdsVtnB5k9i9Y-TPE645qVSo-qLwV3qABbri4TyTvofOA2cyqjkZSyzfRZvJgpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907518/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907518/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907518/settlements"},"terminal_data":null}
+
+
+2025-08-11T15:51:53+05:30 HTTP Code: 200
+CURL Error: 
+Raw Response:
+{"cf_order_id":2195764262,"created_at":"2025-08-11T15:51:55+05:30","customer_details":{"customer_id":"user_68653192d3d51","customer_name":"varsha","customer_email":"varsha415jd@gmail.com","customer_phone":"7767667666","customer_uid":null},"entity":"order","order_amount":970.00,"order_currency":"INR","order_expiry_time":"2025-09-10T15:51:55+05:30","order_id":"ORD_1754907712","order_meta":{"return_url":"https://gifftcard.com/payment_success.php?order_id=ORD_1754907712","notify_url":null,"payment_methods":null},"order_note":null,"order_splits":[],"order_status":"ACTIVE","order_tags":null,"payment_session_id":"session_bOV8ZRXraDCqUUgzl2tABg24k2DY1gbxtxTwNfiMzLiW4OqyaJfzfbCgp4LIqTB0K7YCfX6r-5E8IMHsl3mmrIlfsHtre4ZLTfs9TZ9pj8kEA9rkKVWbS-J4umHmHgpaymentpayment","payments":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907712/payments"},"refunds":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907712/refunds"},"settlements":{"url":"https://sandbox.cashfree.com/pg/orders/ORD_1754907712/settlements"},"terminal_data":null}
+
+

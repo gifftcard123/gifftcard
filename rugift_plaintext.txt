@@ -1,0 +1,9 @@
+
+
+
+
+
+
+{"responseCode": "0", "responseMsg": "APPROVAL", "order_id": "VDGC_00479070", "request_ref_no": "VDIDRucards20250905134445", "data": {"brand_details": [{"product_name": "GPRC", "voucher_name": "GOOGLERCNP", "items": [{"getCardNo": "1234567890123456", "getCardPin": "", "getCardStatus": "A", "getExpiryDate": "", "balanceTotal": 500, "dealNo": "", "receiptNo": "GIFT27282"}]}]}}
+{"responseCode": "0", "responseMsg": "APPROVAL", "order_id": "VDGC_29348552", "request_ref_no": "VDIDRucards20250905143245", "data": {"brand_details": [{"product_name": "APOLLO", "voucher_name": "RUC-APL", "items": [{"getCardNo": "0802010558824545", "getCardPin": "836389", "getCardStatus": "A", "getExpiryDate": "2026-03-08", "balanceTotal": "1000.00", "dealNo": "0000153440", "receiptNo": "GIFT11946"}]}]}}
+{"responseCode": "0", "responseMsg": "APPROVAL", "order_id": "VDGC_32566111", "request_ref_no": "VDIDRucards20250905143809", "data": {"brand_details": [{"product_name": "APOLLO", "voucher_name": "RUC-APL", "items": [{"getCardNo": "0802010558832419", "getCardPin": "108487", "getCardStatus": "A", "getExpiryDate": "2026-03-08", "balanceTotal": "500.00", "dealNo": "0000153441", "receiptNo": "GIFT92202"}]}]}}

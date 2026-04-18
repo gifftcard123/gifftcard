@@ -1,0 +1,1118 @@
+2025-09-03 14:39:33 | rugift_get_evc
+Request: {"order_id":"GC_52106341","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT95347","reqId":"G26073406","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-03 14:58:31 | rugift_get_evc
+Request: {"order_id":"GC_52106341","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT24009","reqId":"G17595990","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-04 16:04:09 | rugift_get_evc
+Request: {"order_id":"GC_20159769","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT20966","reqId":"G66469275","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-04 16:04:48 | rugift_get_evc
+Request: {"order_id":"GC_20159769","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT36389","reqId":"G28985277","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93se82L0cmCU/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCIgJBxzonFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfoVOeLWz/L7cZwi8/QyG+2rv3+BB4Y8sKjNYPsBxcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCja/jlDGrmnms/Mt3F8m7C/0veoZxQsfMtSRCwK3bBwVJ5twUljAlylqSEgjc/IAem2pJM","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 16:04:54 | rugift_get_evc
+Request: {"order_id":"GC_20159769","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT53019","reqId":"G89308915","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-04 16:06:56 | rugift_get_evc
+Request: {"order_id":"GC_21693828","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT26949","reqId":"G48503545","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93sf9G7+fWSV/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCIgJDxz4nFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfoUOePTzfL7cZwi8/QyG+2rv3+BB4Y8sKHPYvcKxMqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCja/vlDGrmnms/Mt3F8m7C/0veoZxQsfMsSRq8K3bBwVJ5twW/MD5mjimbmmyCZJo4tCE5","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 16:25:21 | rugift_get_evc
+Request: {"order_id":"GC_32840080","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT20502","reqId":"G95831756","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 16:25:23 | rugift_get_evc
+Request: {"order_id":"GC_32840080","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT20502","reqId":"G95831756","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93oc+mP9dW6d/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCIgBAwD4nFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfoXP+zWz/L7cZwi8/QyG+2rv3+BB4Y8sKnIY/8HzMqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCja//lDGrmnms/Mt3F8m7C/0veoZxQsfMsTxa4IHbBwVJ5twVL4JVM8vLLqXovVFZpSlQo","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 16:35:34 | rugift_get_evc
+Request: {"order_id":"GC_38865822","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT40900","reqId":"G67537633","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 16:35:35 | rugift_get_evc
+Request: {"order_id":"GC_38865822","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT40900","reqId":"G67537633","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93oW+mH4fWSf/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCIgFAwTMnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfoWM+jWy/L7cZwi8/QyG+2rv3+BB4Y8sKXPZP8LxsqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCja/7lDGrmnms/Mt3F8m7C/0veoZxQsfMqTxq4InbBwVJ5twWXbjUerS1k8lzhysBSMeNu","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 16:57:03 | rugift_get_evc
+Request: {"order_id":"GC_51929022","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT45736","reqId":"G34382214","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 16:57:08 | rugift_get_evc
+Request: {"order_id":"GC_51929022","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT45736","reqId":"G34382214","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93wf+2X0dWSf/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCIgdCwjwnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpHxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zKwx+nB4DpAbSaXTfSLVxYePIinpqJw5T01Y6/","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 17:22:18 | rugift_get_evc
+Request: {"order_id":"GC_67058256","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT60966","reqId":"G34351684","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 17:22:22 | rugift_get_evc
+Request: {"order_id":"GC_67058256","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT60966","reqId":"G34351684","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn938Z8mL1d2Ob/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCIwBHwDknFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpHxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zIxhGiB4DpAbSaXTf7s2gC/gvGW2lrEkR/3rcT","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 18:18:18 | rugift_get_evc
+Request: {"order_id":"GC_00625339","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT18966","reqId":"G42782508","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:18:25 | rugift_get_evc
+Request: {"order_id":"GC_00625339","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT18966","reqId":"G42782508","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93ke9GX4dmWU/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLANNwDknFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpHxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zPzhGiB4DpAbSaXTdrr8s+76wRhqp8VCFy+0q3","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 18:24:58 | rugift_get_evc
+Request: {"order_id":"GC_04537683","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT29852","reqId":"G80557362","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:25:02 | rugift_get_evc
+Request: {"order_id":"GC_04537683","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT29852","reqId":"G80557362","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93ka92T6c26e/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLABAwjknFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpHxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zMzxChA4DpAbSaXTcAbX5b6cONYz6N67isHNL9","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 18:25:51 | rugift_get_evc
+Request: {"order_id":"GC_04537683","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT17807","reqId":"G10679846","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:25:51 | rugift_get_evc
+Request: {"order_id":"GC_04537683","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT17807","reqId":"G10679846","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-04 18:27:27 | rugift_get_evc
+Request: {"order_id":"GC_06144501","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT46297","reqId":"G12143331","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:27:30 | rugift_get_evc
+Request: {"order_id":"GC_06144501","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"300","receiptNo":"GIFT46297","reqId":"G12143331","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93kY82P5cGac/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLABCwTonFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpHxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zKwBqtBoDpAbSaXTfPu6sZDlnUkgeUkE+m1qIf","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 18:34:52 | rugift_get_evc
+Request: {"order_id":"GC_10536994","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT13828","reqId":"G94784716","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:34:54 | rugift_get_evc
+Request: {"order_id":"GC_10536994","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT13828","reqId":"G94784716","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93ge92T7fG+Z/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLAFBxz0nFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfoZPe/VzfL7cZwi8/QyG+2rv3+BB4Y8sKHJYPsAwsqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCsbvDlDGrmnms/Mt3F8m7C/0veoZxQsfMvTBu6KnbBwVJ5twXWm1XjAe4l4ve2bukYlKrt","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 18:49:26 | rugift_get_evc
+Request: {"order_id":"GC_19245771","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"Di29922233","no_of_card":"1","amount":"500","receiptNo":"GIFT47049","reqId":"G88073359","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:49:28 | rugift_get_evc
+Request: {"order_id":"GC_19245771","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"Di29922233","no_of_card":"1","amount":"500","receiptNo":"GIFT47049","reqId":"G88073359","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-04 18:52:48 | rugift_get_evc
+Request: {"order_id":"GC_21336520","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT73396","reqId":"G74353090","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 18:52:49 | rugift_get_evc
+Request: {"order_id":"GC_21336520","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT73396","reqId":"G74353090","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93sf8WT7cGSd/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLAdHxzknFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfoYPOLQyvL7cZwi8/QyG+2rv3+BB4Y8sKHLYfoCzcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCsb/7lDGrmnms/Mt3F8m7C/0veoZxQsfMpTBCxJHbBwVJ5twWyovjZvTmrel8WhHFUchQw","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 19:10:43 | rugift_get_evc
+Request: {"order_id":"GC_32077080","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"Di29922233","no_of_card":"1","amount":"500","receiptNo":"GIFT35297","reqId":"G30773626","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 19:10:44 | rugift_get_evc
+Request: {"order_id":"GC_32077080","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"Di29922233","no_of_card":"1","amount":"500","receiptNo":"GIFT35297","reqId":"G30773626","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-04 19:13:29 | rugift_get_evc
+Request: {"order_id":"GC_33740658","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT78849","reqId":"G92961979","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 19:13:30 | rugift_get_evc
+Request: {"order_id":"GC_33740658","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT78849","reqId":"G92961979","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93od9WP9c2OV/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLQNGwTgnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfURO+rSyvL7cZwi8/QyG+2rv3+BB4Y8sKjMYP4FxsqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxj5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJCsafrlDGrmnms/Mt3F8m7C/0veoZxQsfMpRxu8K3bBwVJ5twU2lxTFl3+BpxCUAGa4cW4Y","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 19:22:40 | rugift_get_evc
+Request: {"order_id":"GC_39194747","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT79537","reqId":"G61368866","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 19:22:45 | rugift_get_evc
+Request: {"order_id":"GC_39194747","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT79537","reqId":"G61368866","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93oX8275cmKa/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLQBHxjgnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpfxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zJzx2nBoDpAbSaXTcg4SZKBTDP+RexBYryOE3V","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-04 19:27:14 | rugift_get_evc
+Request: {"order_id":"GC_42038164","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT23735","reqId":"G65158277","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-04 19:27:17 | rugift_get_evc
+Request: {"order_id":"GC_42038164","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT23735","reqId":"G65158277","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn930c8mT1dGCZ/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRjCLQBCwzMnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpfxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zMxR+nBIDpAbSaXTeLdazWIAwXYTszNduHNKeY","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 13:24:31 | rugift_get_evc
+Request: {"order_id":"GC_88374848","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT39108","reqId":"G39643822","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 13:24:31 | rugift_get_evc
+Request: {"order_id":"GC_88374848","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT39108","reqId":"G39643822","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-05 13:24:56 | rugift_get_evc
+Request: {"order_id":"GC_88374848","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT15457","reqId":"G20092410","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 13:25:00 | rugift_get_evc
+Request: {"order_id":"GC_88374848","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT15457","reqId":"G20092410","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93EW8WD5fWKV/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCJwBBxzwnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpfxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zPwxyhBoDpAbSaXTeMBl8mEuHRhPStqBkLAJcq","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 13:26:02 | rugift_get_evc
+Request: {"order_id":"GC_89292897","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"CNPIN","no_of_card":"1","amount":"2000","receiptNo":"GIFT42202","reqId":"G15513426","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 13:26:03 | rugift_get_evc
+Request: {"order_id":"GC_89292897","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"CNPIN","no_of_card":"1","amount":"2000","receiptNo":"GIFT42202","reqId":"G15513426","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-05 13:29:31 | rugift_get_evc
+Request: {"order_id":"GC_91379243","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"1000","receiptNo":"GIFT50634","reqId":"G13065002","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 13:29:35 | rugift_get_evc
+Request: {"order_id":"GC_91379243","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"1000","receiptNo":"GIFT50634","reqId":"G13065002","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93Af8WD0d2Ke/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCJwBMwTknFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUQOOLQzfL7cZwi8/QyG+2rv3+BB4Y8sKnLaPsCwcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxs5TteGMCgGK6MAbRYhix0DLJJ0d+3/N3QW44NomiRKskaiAc/U/WSldrOxhikAJemZfv/Ambkznw5NNHc9lTjslPEo/levuFKShO+IWCe4XJZlwWAbIyyOX0Dqws16Dksxk9N/Q==","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 13:44:45 | rugift_get_evc
+Request: {"order_id":"GC_00479070","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT27282","reqId":"G73886253","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 13:44:47 | rugift_get_evc
+Request: {"order_id":"GC_00479070","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"GOOGLERCNP","no_of_card":"1","amount":"500","receiptNo":"GIFT27282","reqId":"G73886253","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93ke9mD0dWGd/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCJwZBxj4nFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kFZzMEXdzCzgvFFTDEDAgQJylyS9EjcAIjFGu/AtBoPgo/Z25n3bwV6eFL0UpjTDqfXsSv+gglO+W1YmOj0Tsk1L5sN7zIwP0QOenRyeb1fZ5n8eUFOf69i0aGS54msrLbfe8Qk43JE+ARXdZYwoyYEvwjzr+aua2OFlkaFiy3S9+OfIqRCPR6fjLazDKDy3WxBkUz1bQ8PKg1qzVEGpfxROPCQLVpiDRbD7JJ0d+k4M3CB9te5S3BfOMQy1FRHpDh86zMwRqsA4DpAbSaXTcfdFBRD/iVn43FhYdYiUcy","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 14:29:05 | rugift_get_evc
+Request: {"order_id":"GC_27139491","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"Di29922233","no_of_card":"1","amount":"700","receiptNo":"GIFT19277","reqId":"G57986320","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 14:29:08 | rugift_get_evc
+Request: {"order_id":"GC_27139491","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"Di29922233","no_of_card":"1","amount":"700","receiptNo":"GIFT19277","reqId":"G57986320","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-05 14:32:46 | rugift_get_evc
+Request: {"order_id":"GC_29348552","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"1000","receiptNo":"GIFT11946","reqId":"G68251348","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 14:32:46 | rugift_get_evc
+Request: {"order_id":"GC_29348552","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"1000","receiptNo":"GIFT11946","reqId":"G68251348","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93sX8WP1cGOf/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCIAFHxj4nFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUTP+/RyfL7cZwi8/QyG+2rv3+BB4Y8sKjKZ/wKzcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxs5TteGMCgGK6MAbRYhix0DLJJ0d+3/N3QW44NomiRKskaiAc/U/WSldrOxhikAJenaP33Ambkznw5NNHc9lTjslPEo/levuFKThKxJmKe4XJZlwWAmiHeI+gLVx1BKgonFbpKiQ==","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 14:38:09 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT92202","reqId":"G75180763","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 14:38:10 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT92202","reqId":"G75180763","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93oc92H7dGec/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCIAFNwjInFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUSOe7UxfL7cZwi8/QyG+2rv3+BB4Y8sKHJafsKw8qRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxs5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJGgaPjlDGrmnms/Mt3F8m7C/0veoZxQsfMnTRG4IHbBwVJ5twVXZs24euBOgmotcn2xht7o","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 15:27:38 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT45987","reqId":"G90774353","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 15:27:40 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT45987","reqId":"G90774353","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-05 16:00:19 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT38282","reqId":"G98446418","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 16:00:20 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT38282","reqId":"G98446418","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-05 16:35:45 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT95966","reqId":"G76933036","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 16:35:46 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT95966","reqId":"G76933036","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-05 16:42:17 | rugift_get_evc
+Request: {"order_id":"GC_07050765","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"300","receiptNo":"GIFT77983","reqId":"G88667622","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 16:42:18 | rugift_get_evc
+Request: {"order_id":"GC_07050765","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"300","receiptNo":"GIFT77983","reqId":"G88667622","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93kZ8mL9cmCY/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCIgZHwzwnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUVP+zUyPL7cZwi8/QyG+2rv3+BB4Y8sKjKYfoFwsqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxs5TteGMCgGK6MAbRYhix0DLJJ0d+1/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJGhZP7lDGrmnms/Mt3F8m7C/0veoZxQsfMpSBqwIXbBwVJ5twUm4jNWGorEhEoNJIn1Yl1S","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 16:55:27 | rugift_get_evc
+Request: {"order_id":"GC_14936544","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"200","receiptNo":"GIFT60652","reqId":"G55653949","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 16:55:28 | rugift_get_evc
+Request: {"order_id":"GC_14936544","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"200","receiptNo":"GIFT60652","reqId":"G55653949","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93ga+2T7cGKZ/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCIgdAwDwnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUUMu/dzPL7cZwi8/QyG+2rv3+BB4Y8sKLAYPsAx8qRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxs5TteGMCgGK6MAbRYhix0DLJJ0d+0/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJGhZf3lDGrmnms/Mt3F8m7C/0veoZxQsfMoTxW9IHbBwVJ5twUXQNPCFV/hM2813F44Qhop","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-05 16:58:49 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT65881","reqId":"G31863824","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 16:58:50 | rugift_get_evc
+Request: {"order_id":"GC_32566111","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT65881","reqId":"G31863824","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-05 17:05:23 | rugift_get_evc
+Request: {"order_id":"GC_20804603","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"600","receiptNo":"GIFT69068","reqId":"G15368870","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: 
+-----------------------------
+2025-09-05 17:05:24 | rugift_get_evc
+Request: {"order_id":"GC_20804603","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"600","receiptNo":"GIFT69068","reqId":"G15368870","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93se+mf5c2ae/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRnCIwJAwDgnFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUXP+nWzfL7cZwi8/QyG+2rv3+BB4Y8sKHKZv4LwcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfuxs5TteGMCgGK6MAbRYhix0DLJJ0d+w/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJGhZfDlDGrmnms/Mt3F8m7C/0veoZxQsfMoRhO+KnbBwVJ5twWeIdGvcFtHuLELlHcODBvQ","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-08 11:34:57 | rugift_get_evc
+Request: {"order_id":"GC_14638005","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT71550","reqId":"G23461522","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-08 11:34:58 | rugift_get_evc
+Request: {"order_id":"GC_14638005","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT71550","reqId":"G23461522","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-08 11:34:59 | cashfree_refund
+Request: {"refund_amount":455,"refund_id":"RF1757311498","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920477990,"cf_refund_id":"refund_1319510964","created_at":"2025-09-08T11:34:58+05:30","entity":"refund","metadata":null,"order_id":"GC_14638005","processed_at":null,"refund_amount":455.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1757311498","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-08 11:41:49 | rugift_get_evc
+Request: {"order_id":"GC_18776266","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT57840","reqId":"G96269037","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-08 11:41:55 | rugift_get_evc
+Request: {"order_id":"GC_18776266","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT57840","reqId":"G96269037","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93gW9WD7d2Cb/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRTCJQZExjInFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUWO+7dzvL7cZwi8/QyG+2rv3+BB4Y8sKLBZfcLxcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfu1l5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJGjbP7lDGrmnms/Mt3F8m7C/0veoZxQsfMrSBu8InbBwVJ5twU/hDNJ9HB+ttSrmdOM+3KK","message":"Buy Evc Resp","success":true}
+
+HTTP Code: 200
+-----------------------------
+2025-09-08 11:41:55 | rugift_get_evc
+Request: {"order_id":"GC_18776266","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"RUC-APL","no_of_card":"1","amount":"500","receiptNo":"GIFT57840","reqId":"G96269037","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":"YBt/iD3LO77/xKx9FixyTLpy8s4Ngj7HPVDi3If5gNWrrj09lJuwsnwGoW5HH2PAvcrGUD8KxGQwvdpRTJQTtjBn93gW9WD7d2Cb/DmtMGXuk7e8Zk+QK+0SQU6+cWPmk6RQnnsZiEuc+7wBBesL6IQpFRTCJQZExjInFJNDjcRVNk/GuEOmWV4U8MEIsnUZMLzMScrmtzm2+NNFNXMy4vdOgz+dRVxsS3kDZy4LM7/AwF2IFjzZChIqOxdxT558chpEeXatDbh7LQhNaWJllqEE4f8ayVAYbGPaXNWY2BszEcT4enmhwzIm1bpoMb7FwfUWO+7dzvL7cZwi8/QyG+2rv3+BB4Y8sKLBZfcLxcqRcKMEXPFvwoqJMqp4muioubuOFn9dTkntXNOIQLaAFeMhAHOMizyZyTXiWhZrm+Fbfu1l5TteGMCgGK6MAbRYhix0DLJJ0d+z/N3ORY4frGSTbMgehSUeHu2Il8jOxhilBJGjbP7lDGrmnms/Mt3F8m7C/0veoZxQsfMrSBu8InbBwVJ5twU/hDNJ9HB+ttSrmdOM+3KK","message":"Buy Evc Resp","success":true}
+
+Decrypted Response: {"responseCode": "0", "responseMsg": "APPROVAL", "order_id": "VDGC_18776266", "request_ref_no": "VDIDRucards20250908114149", "data": {"brand_details": [{"product_name": "APOLLO", "voucher_name": "RUC-APL", "items": [{"getCardNo": "0802010558870482", "getCardPin": "284891", "getCardStatus": "A", "getExpiryDate": "2026-03-11", "balanceTotal": "500.00", "dealNo": "0000153707", "receiptNo": "GIFT57840"}]}]}}
+HTTP Code: 200
+-----------------------------
+2025-09-16 17:33:38 | rugift_get_evc
+Request: {"order_id":"GC_41834617","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"500","receiptNo":"GIFT68265","reqId":"G52495300","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-16 17:33:38 | rugift_get_evc
+Request: {"order_id":"GC_41834617","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"500","receiptNo":"GIFT68265","reqId":"G52495300","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"msg":"Error loading the user RGID00403539"}
+
+HTTP Code: 401
+-----------------------------
+2025-09-16 17:33:40 | cashfree_refund
+Request: {"refund_amount":490,"refund_id":"RF1758024218","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920704578,"cf_refund_id":"refund_1319515776","created_at":"2025-09-16T17:33:39+05:30","entity":"refund","metadata":null,"order_id":"GC_41834617","processed_at":null,"refund_amount":490.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758024218","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-16 17:40:06 | rugift_get_evc
+Request: {"order_id":"GC_45719945","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT23338","reqId":"G37240912","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-16 17:40:07 | rugift_get_evc
+Request: {"order_id":"GC_45719945","client_id":"hawkeyepaymentssolutionsllp@552588","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT23338","reqId":"G37240912","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Client ID not found: hawkeyepaymentssolutionsllp@552588","success":false}
+
+HTTP Code: 404
+-----------------------------
+2025-09-16 17:40:14 | cashfree_refund
+Request: {"refund_amount":98,"refund_id":"RF1758024607","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920704716,"cf_refund_id":"refund_1319515788","created_at":"2025-09-16T17:40:14+05:30","entity":"refund","metadata":null,"order_id":"GC_45719945","processed_at":null,"refund_amount":98.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758024607","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-16 17:44:00 | rugift_get_evc
+Request: {"order_id":"GC_48078143","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT29937","reqId":"G54132065","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-16 17:44:00 | rugift_get_evc
+Request: {"order_id":"GC_48078143","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT29937","reqId":"G54132065","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-16 17:44:02 | cashfree_refund
+Request: {"refund_amount":98,"refund_id":"RF1758024840","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920704907,"cf_refund_id":"refund_1319515901","created_at":"2025-09-16T17:44:01+05:30","entity":"refund","metadata":null,"order_id":"GC_48078143","processed_at":null,"refund_amount":98.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758024840","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-16 17:46:09 | rugift_get_evc
+Request: {"order_id":"GC_49384435","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"500","receiptNo":"GIFT91785","reqId":"G23220218","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-16 17:46:09 | rugift_get_evc
+Request: {"order_id":"GC_49384435","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"500","receiptNo":"GIFT91785","reqId":"G23220218","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-16 17:46:12 | cashfree_refund
+Request: {"refund_amount":450,"refund_id":"RF1758024969","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920704938,"cf_refund_id":"refund_1319515905","created_at":"2025-09-16T17:46:12+05:30","entity":"refund","metadata":null,"order_id":"GC_49384435","processed_at":null,"refund_amount":450.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758024969","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-18 18:02:30 | rugift_get_evc
+Request: {"order_id":"GC_86978111","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT57987","reqId":"G46090977","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-18 18:02:30 | rugift_get_evc
+Request: {"order_id":"GC_86978111","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT57987","reqId":"G46090977","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-18 18:02:32 | cashfree_refund
+Request: {"refund_amount":45,"refund_id":"RF1758198750","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920768066,"cf_refund_id":"refund_1319517181","created_at":"2025-09-18T18:02:32+05:30","entity":"refund","metadata":null,"order_id":"GC_86978111","processed_at":null,"refund_amount":45.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758198750","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-18 18:10:52 | rugift_get_evc
+Request: {"order_id":"GC_92025439","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT23802","reqId":"G65263845","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-18 18:10:52 | rugift_get_evc
+Request: {"order_id":"GC_92025439","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT23802","reqId":"G65263845","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-18 18:10:54 | cashfree_refund
+Request: {"refund_amount":45,"refund_id":"RF1758199252","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920768143,"cf_refund_id":"refund_1319517184","created_at":"2025-09-18T18:10:54+05:30","entity":"refund","metadata":null,"order_id":"GC_92025439","processed_at":null,"refund_amount":45.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758199252","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-18 18:12:45 | rugift_get_evc
+Request: {"order_id":"GC_93356594","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT59683","reqId":"G55172925","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-18 18:12:46 | rugift_get_evc
+Request: {"order_id":"GC_93356594","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT59683","reqId":"G55172925","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-18 18:12:47 | cashfree_refund
+Request: {"refund_amount":98,"refund_id":"RF1758199366","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920768170,"cf_refund_id":"refund_1319517186","created_at":"2025-09-18T18:12:47+05:30","entity":"refund","metadata":null,"order_id":"GC_93356594","processed_at":null,"refund_amount":98.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758199366","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-18 18:15:10 | rugift_get_evc
+Request: {"order_id":"GC_94816932","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT84833","reqId":"G45445690","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-18 18:15:10 | rugift_get_evc
+Request: {"order_id":"GC_94816932","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT84833","reqId":"G45445690","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-18 18:15:12 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758199510","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920768212,"cf_refund_id":"refund_1319517189","created_at":"2025-09-18T18:15:12+05:30","entity":"refund","metadata":null,"order_id":"GC_94816932","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758199510","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-19 13:30:20 | rugift_get_evc
+Request: {"order_id":"GC_87554108","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT57415","reqId":"G54885185","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-19 13:30:20 | rugift_get_evc
+Request: {"order_id":"GC_87554108","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT57415","reqId":"G54885185","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-19 13:30:21 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758268820","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920789122,"cf_refund_id":"refund_1319517896","created_at":"2025-09-19T13:30:23+05:30","entity":"refund","metadata":null,"order_id":"GC_87554108","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758268820","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-19 13:32:15 | rugift_get_evc
+Request: {"order_id":"GC_89055442","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT72850","reqId":"G43156793","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-19 13:32:15 | rugift_get_evc
+Request: {"order_id":"GC_89055442","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT72850","reqId":"G43156793","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-19 13:32:16 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758268935","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920789149,"cf_refund_id":"refund_1319517899","created_at":"2025-09-19T13:32:17+05:30","entity":"refund","metadata":null,"order_id":"GC_89055442","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758268935","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-22 17:49:56 | rugift_get_evc
+Request: {"order_id":"GC_35642832","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"200","receiptNo":"GIFT98069","reqId":"G67072735","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-22 17:49:56 | rugift_get_evc
+Request: {"order_id":"GC_35642832","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"200","receiptNo":"GIFT98069","reqId":"G67072735","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":"M2VW5ulvoa8TAh2YVDFdX4UIg3kS3QOHtQ+pElNMbKIWyY1gs1x0tMAwPxXlVw==","error":"Denomination is Wrong","success":false}
+
+HTTP Code: 200
+-----------------------------
+2025-09-22 17:49:56 | rugift_get_evc
+Request: {"order_id":"GC_35642832","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"200","receiptNo":"GIFT98069","reqId":"G67072735","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":"M2VW5ulvoa8TAh2YVDFdX4UIg3kS3QOHtQ+pElNMbKIWyY1gs1x0tMAwPxXlVw==","error":"Denomination is Wrong","success":false}
+
+HTTP Code: 200
+-----------------------------
+2025-09-22 17:49:57 | cashfree_refund
+Request: {"refund_amount":180,"refund_id":"RF1758543596","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920864424,"cf_refund_id":"refund_1319519168","created_at":"2025-09-22T17:49:58+05:30","entity":"refund","metadata":null,"order_id":"GC_35642832","processed_at":null,"refund_amount":180.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758543596","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 09:29:38 | rugift_get_evc
+Request: {"order_id":"GC_27416085","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT97839","reqId":"G38427205","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 09:29:40 | rugift_get_evc
+Request: {"order_id":"GC_27416085","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT97839","reqId":"G38427205","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6075762529051985","getCardNo":"ARVG4FYUU14462","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT97839"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_27416085","request_ref_no":"VDRucards6420250925092940","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 09:56:22 | rugift_get_evc
+Request: {"order_id":"GC_27416085","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT30369","reqId":"G39708681","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 09:56:23 | rugift_get_evc
+Request: {"order_id":"GC_27416085","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT30369","reqId":"G39708681","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-25 09:56:24 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758774383","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920950896,"cf_refund_id":"refund_1319521029","created_at":"2025-09-25T09:56:26+05:30","entity":"refund","metadata":null,"order_id":"GC_27416085","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758774383","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:00:48 | rugift_get_evc
+Request: {"order_id":"GC_46077304","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT27106","reqId":"G80227847","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:00:48 | rugift_get_evc
+Request: {"order_id":"GC_46077304","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT27106","reqId":"G80227847","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-25 10:00:51 | cashfree_refund
+Request: {"refund_amount":45,"refund_id":"RF1758774648","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951082,"cf_refund_id":"refund_1319521030","created_at":"2025-09-25T10:00:52+05:30","entity":"refund","metadata":null,"order_id":"GC_46077304","processed_at":null,"refund_amount":45.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758774648","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:04:34 | rugift_get_evc
+Request: {"order_id":"GC_48377004","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT53931","reqId":"G75990688","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:04:35 | rugift_get_evc
+Request: {"order_id":"GC_48377004","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT53931","reqId":"G75990688","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-25 10:04:38 | cashfree_refund
+Request: {"refund_amount":98,"refund_id":"RF1758774875","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951121,"cf_refund_id":"refund_1319521031","created_at":"2025-09-25T10:04:39+05:30","entity":"refund","metadata":null,"order_id":"GC_48377004","processed_at":null,"refund_amount":98.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758774875","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:07:16 | rugift_get_evc
+Request: {"order_id":"GC_49987117","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT76264","reqId":"G58138965","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:07:17 | rugift_get_evc
+Request: {"order_id":"GC_49987117","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT76264","reqId":"G58138965","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6076282616062874","getCardNo":"ARVGZFMQ567363","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT76264"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_49987117","request_ref_no":"VDRucards6420250925100718","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:10:52 | rugift_get_evc
+Request: {"order_id":"GC_49987117","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT57244","reqId":"G97008358","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:10:52 | rugift_get_evc
+Request: {"order_id":"GC_49987117","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT57244","reqId":"G97008358","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-25 10:10:54 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758775252","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951132,"cf_refund_id":"refund_1319521032","created_at":"2025-09-25T10:10:55+05:30","entity":"refund","metadata":null,"order_id":"GC_49987117","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758775252","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:12:31 | rugift_get_evc
+Request: {"order_id":"GC_53177175","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT20182","reqId":"G52708257","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:12:32 | rugift_get_evc
+Request: {"order_id":"GC_53177175","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT20182","reqId":"G52708257","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6247809842855003","getCardNo":"ARVGHSF5M19271","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT20182"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_53177175","request_ref_no":"VDRucards6420250925101233","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:14:46 | rugift_get_evc
+Request: {"order_id":"GC_53177175","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT44321","reqId":"G66522437","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:14:47 | rugift_get_evc
+Request: {"order_id":"GC_53177175","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT44321","reqId":"G66522437","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-25 10:14:50 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758775487","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951152,"cf_refund_id":"refund_1319521033","created_at":"2025-09-25T10:14:51+05:30","entity":"refund","metadata":null,"order_id":"GC_53177175","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758775487","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:17:18 | rugift_get_evc
+Request: {"order_id":"GC_56099985","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT64437","reqId":"G58105044","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:17:19 | rugift_get_evc
+Request: {"order_id":"GC_56099985","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT64437","reqId":"G58105044","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6247809939594334","getCardNo":"ARVGRCG3W35396","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT64437"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_56099985","request_ref_no":"VDRucards6420250925101720","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:19:21 | rugift_get_evc
+Request: {"order_id":"GC_57325504","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT96056","reqId":"G46415666","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:19:22 | rugift_get_evc
+Request: {"order_id":"GC_57325504","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT96056","reqId":"G46415666","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6247810491164954","getCardNo":"ARVGD4Y9ZU1542","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT96056"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_57325504","request_ref_no":"VDRucards6420250925101923","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:47:33 | rugift_get_evc
+Request: {"order_id":"GC_57325504","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT25263","reqId":"G68478928","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:47:34 | rugift_get_evc
+Request: {"order_id":"GC_57325504","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT25263","reqId":"G68478928","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-25 10:47:35 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758777454","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951210,"cf_refund_id":"refund_1319521045","created_at":"2025-09-25T10:47:36+05:30","entity":"refund","metadata":null,"order_id":"GC_57325504","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758777454","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:48:31 | rugift_get_evc
+Request: {"order_id":"GC_74796206","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT64584","reqId":"G53682826","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:48:32 | rugift_get_evc
+Request: {"order_id":"GC_74796206","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT64584","reqId":"G53682826","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6419424552141242","getCardNo":"ARVGY5AKU75436","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT64584"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_74796206","request_ref_no":"VDRucards6420250925104833","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:48:32 | rugift_get_evc
+Request: {"order_id":"GC_74796206","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT64584","reqId":"G53682826","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6419424552141242","getCardNo":"ARVGY5AKU75436","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT64584"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_74796206","request_ref_no":"VDRucards6420250925104833","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:48:33 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758777512","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951523,"cf_refund_id":"refund_1319521047","created_at":"2025-09-25T10:48:35+05:30","entity":"refund","metadata":null,"order_id":"GC_74796206","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758777512","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 10:58:44 | rugift_get_evc
+Request: {"order_id":"GC_80920667","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT93967","reqId":"G37249613","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 10:58:46 | rugift_get_evc
+Request: {"order_id":"GC_80920667","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT93967","reqId":"G37249613","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6419705864050781","getCardNo":"ARVG2PJJP97947","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT93967"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_80920667","request_ref_no":"VDRucards6420250925105846","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:58:46 | rugift_get_evc
+Request: {"order_id":"GC_80920667","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT93967","reqId":"G37249613","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6419705864050781","getCardNo":"ARVG2PJJP97947","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT93967"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_80920667","request_ref_no":"VDRucards6420250925105846","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 10:58:47 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758778126","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951695,"cf_refund_id":"refund_1319521169","created_at":"2025-09-25T10:58:49+05:30","entity":"refund","metadata":null,"order_id":"GC_80920667","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758778126","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 11:11:25 | rugift_get_evc
+Request: {"order_id":"GC_88533732","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT84948","reqId":"G34306717","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 11:11:27 | rugift_get_evc
+Request: {"order_id":"GC_88533732","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT84948","reqId":"G34306717","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6419772173669460","getCardNo":"ARVGGMHZ742457","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT84948"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_88533732","request_ref_no":"VDRucards6420250925111128","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 11:11:27 | rugift_get_evc
+Request: {"order_id":"GC_88533732","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT84948","reqId":"G34306717","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6419772173669460","getCardNo":"ARVGGMHZ742457","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-25","receiptNo":"GIFT84948"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_88533732","request_ref_no":"VDRucards6420250925111128","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-25 11:11:29 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1758778887","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951792,"cf_refund_id":"refund_1319521171","created_at":"2025-09-25T11:11:30+05:30","entity":"refund","metadata":null,"order_id":"GC_88533732","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758778887","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-25 11:20:54 | rugift_get_evc
+Request: {"order_id":"GC_94233225","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT85846","reqId":"G15357305","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-25 11:20:54 | rugift_get_evc
+Request: {"order_id":"GC_94233225","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"100","receiptNo":"GIFT85846","reqId":"G15357305","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-09-25 11:20:56 | cashfree_refund
+Request: {"refund_amount":98,"refund_id":"RF1758779454","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114920951961,"cf_refund_id":"refund_1319521179","created_at":"2025-09-25T11:20:57+05:30","entity":"refund","metadata":null,"order_id":"GC_94233225","processed_at":null,"refund_amount":98.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758779454","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-27 10:01:18 | rugift_get_evc
+Request: {"order_id":"GC_74435417","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT77305","reqId":"G86770127","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-27 10:01:18 | rugift_get_evc
+Request: {"order_id":"GC_74435417","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT77305","reqId":"G86770127","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-27 10:01:22 | cashfree_refund
+Request: {"refund_amount":45,"refund_id":"RF1758947478","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921008767,"cf_refund_id":"refund_1319523119","created_at":"2025-09-27T10:01:22+05:30","entity":"refund","metadata":null,"order_id":"GC_74435417","processed_at":null,"refund_amount":45.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1758947478","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-29 12:46:23 | rugift_get_evc
+Request: {"order_id":"GC_01495413","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT21028","reqId":"G38122483","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-29 12:46:23 | rugift_get_evc
+Request: {"order_id":"GC_01495413","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT21028","reqId":"G38122483","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-29 12:46:25 | cashfree_refund
+Request: {"refund_amount":45,"refund_id":"RF1759130183","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921044266,"cf_refund_id":"refund_1319523747","created_at":"2025-09-29T12:46:27+05:30","entity":"refund","metadata":null,"order_id":"GC_01495413","processed_at":null,"refund_amount":45.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759130183","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-29 12:49:20 | rugift_get_evc
+Request: {"order_id":"GC_03205810","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT78562","reqId":"G56669010","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-29 12:49:22 | rugift_get_evc
+Request: {"order_id":"GC_03205810","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT78562","reqId":"G56669010","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6935036730301341","getCardNo":"ARVGQ6WSP31493","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-29","receiptNo":"GIFT78562"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_03205810","request_ref_no":"VDRucards6420250929124923","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 12:49:22 | rugift_get_evc
+Request: {"order_id":"GC_03205810","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT78562","reqId":"G56669010","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6935036730301341","getCardNo":"ARVGQ6WSP31493","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-29","receiptNo":"GIFT78562"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_03205810","request_ref_no":"VDRucards6420250929124923","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 12:49:24 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1759130362","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921044311,"cf_refund_id":"refund_1319523758","created_at":"2025-09-29T12:49:26+05:30","entity":"refund","metadata":null,"order_id":"GC_03205810","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759130362","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-29 14:01:32 | rugift_get_evc
+Request: {"order_id":"GC_46603533","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT65473","reqId":"G83794470","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-29 14:01:34 | rugift_get_evc
+Request: {"order_id":"GC_46603533","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT65473","reqId":"G83794470","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6935038256841856","getCardNo":"ARVGMM5D9W6279","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-29","receiptNo":"GIFT65473"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_46603533","request_ref_no":"VDRucards6420250929140136","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 14:01:34 | rugift_get_evc
+Request: {"order_id":"GC_46603533","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT65473","reqId":"G83794470","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6935038256841856","getCardNo":"ARVGMM5D9W6279","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-29","receiptNo":"GIFT65473"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_46603533","request_ref_no":"VDRucards6420250929140136","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-29 14:01:35 | cashfree_refund
+Request: {"refund_amount":90,"refund_id":"RF1759134694","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921045910,"cf_refund_id":"refund_1319523912","created_at":"2025-09-29T14:01:38+05:30","entity":"refund","metadata":null,"order_id":"GC_46603533","processed_at":null,"refund_amount":90.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759134694","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-29 15:52:06 | rugift_get_evc
+Request: {"order_id":"GC_12906637","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT66409","reqId":"G79200650","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-29 15:52:08 | rugift_get_evc
+Request: {"order_id":"GC_12906637","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"100","receiptNo":"GIFT66409","reqId":"G79200650","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"100.00","dealNo":"6935037709374268","getCardNo":"ARVG7YHQD69411","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-03-29","receiptNo":"GIFT66409"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_12906637","request_ref_no":"VDRucards6420250929155209","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-09-30 14:29:46 | rugift_get_evc
+Request: {"order_id":"GC_27447163","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT54236","reqId":"G38905062","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-30 14:29:47 | rugift_get_evc
+Request: {"order_id":"GC_27447163","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT54236","reqId":"G38905062","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-30 14:29:49 | cashfree_refund
+Request: {"refund_amount":196,"refund_id":"RF1759222787","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921078918,"cf_refund_id":"refund_1319525632","created_at":"2025-09-30T14:29:49+05:30","entity":"refund","metadata":null,"order_id":"GC_27447163","processed_at":null,"refund_amount":196.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759222787","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-30 14:39:57 | rugift_get_evc
+Request: {"order_id":"GC_33586304","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT27143","reqId":"G27266734","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-30 14:39:58 | rugift_get_evc
+Request: {"order_id":"GC_33586304","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT27143","reqId":"G27266734","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"The token has been expired.","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-30 14:39:59 | cashfree_refund
+Request: {"refund_amount":196,"refund_id":"RF1759223398","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921079066,"cf_refund_id":"refund_1319525638","created_at":"2025-09-30T14:39:59+05:30","entity":"refund","metadata":null,"order_id":"GC_33586304","processed_at":null,"refund_amount":196.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759223398","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-30 15:14:26 | rugift_get_evc
+Request: {"order_id":"GC_54348236","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT15542","reqId":"G46917766","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-30 15:14:27 | rugift_get_evc
+Request: {"order_id":"GC_54348236","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT15542","reqId":"G46917766","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-30 15:14:29 | cashfree_refund
+Request: {"refund_amount":196,"refund_id":"RF1759225467","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921080006,"cf_refund_id":"refund_1319525685","created_at":"2025-09-30T15:14:29+05:30","entity":"refund","metadata":null,"order_id":"GC_54348236","processed_at":null,"refund_amount":196.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759225467","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-30 15:25:32 | rugift_get_evc
+Request: {"order_id":"GC_60972799","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT91952","reqId":"G10679810","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-30 15:25:33 | rugift_get_evc
+Request: {"order_id":"GC_60972799","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT91952","reqId":"G10679810","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-30 15:25:34 | cashfree_refund
+Request: {"refund_amount":196,"refund_id":"RF1759226133","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921081155,"cf_refund_id":"refund_1319525695","created_at":"2025-09-30T15:25:34+05:30","entity":"refund","metadata":null,"order_id":"GC_60972799","processed_at":null,"refund_amount":196.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759226133","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-09-30 15:42:19 | rugift_get_evc
+Request: {"order_id":"GC_70956969","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT42872","reqId":"G11692823","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-09-30 15:42:20 | rugift_get_evc
+Request: {"order_id":"GC_70956969","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT42872","reqId":"G11692823","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-09-30 15:42:22 | cashfree_refund
+Request: {"refund_amount":196,"refund_id":"RF1759227140","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921083014,"cf_refund_id":"refund_1319525735","created_at":"2025-09-30T15:42:21+05:30","entity":"refund","metadata":null,"order_id":"GC_70956969","processed_at":null,"refund_amount":196.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759227140","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-10-01 16:12:25 | rugift_get_evc
+Request: {"order_id":"GC_53157890","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT71878","reqId":"G42017915","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-10-01 16:12:26 | rugift_get_evc
+Request: {"order_id":"GC_53157890","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT71878","reqId":"G42017915","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-10-01 16:12:27 | cashfree_refund
+Request: {"refund_amount":196,"refund_id":"RF1759315346","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921114830,"cf_refund_id":"refund_1319526319","created_at":"2025-10-01T16:12:27+05:30","entity":"refund","metadata":null,"order_id":"GC_53157890","processed_at":null,"refund_amount":196.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759315346","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-10-01 16:13:38 | rugift_get_evc
+Request: {"order_id":"GC_53874587","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT72419","reqId":"G42835154","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-10-01 16:13:39 | rugift_get_evc
+Request: {"order_id":"GC_53874587","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"ArchiesGalleryoy7sgTiiLKxmLJuQ","no_of_card":"1","amount":"50","receiptNo":"GIFT72419","reqId":"G42835154","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"50.00","dealNo":"1544097028144695","getCardNo":"ARVG1HAYY96364","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-04-01","receiptNo":"GIFT72419"}],"product_name":"Archies Gallery","voucher_name":"ArchiesGalleryoy7sgTiiLKxmLJuQ"}]},"order_id":"VDGC_53874587","request_ref_no":"VDRucards6420251001161339","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-10-07 19:24:31 | rugift_get_evc
+Request: {"order_id":"GC_52382759","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"500","receiptNo":"GIFT68917","reqId":"G28117680","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-10-07 19:24:32 | rugift_get_evc
+Request: {"order_id":"GC_52382759","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"500","receiptNo":"GIFT68917","reqId":"G28117680","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-10-07 19:24:33 | cashfree_refund
+Request: {"refund_amount":490,"refund_id":"RF1759845272","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921265989,"cf_refund_id":"refund_1319528652","created_at":"2025-10-07T19:24:33+05:30","entity":"refund","metadata":null,"order_id":"GC_52382759","processed_at":null,"refund_amount":490.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759845272","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-10-08 20:47:24 | rugift_get_evc
+Request: {"order_id":"GC_66126388","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"BlinkitVU4POJ5r18wHEspT","no_of_card":"1","amount":"250","receiptNo":"GIFT57335","reqId":"G11296013","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-10-08 20:47:26 | rugift_get_evc
+Request: {"order_id":"GC_66126388","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"BlinkitVU4POJ5r18wHEspT","no_of_card":"1","amount":"250","receiptNo":"GIFT57335","reqId":"G11296013","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"250.00","dealNo":"2296341761857104","getCardNo":"GYF250ABW6SHY7H6","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-02-14","receiptNo":"GIFT57335"}],"product_name":"Blinkit","voucher_name":"BlinkitVU4POJ5r18wHEspT"}]},"order_id":"VDGC_66126388","request_ref_no":"VDRucards6420251008204725","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-10-08 20:54:53 | rugift_get_evc
+Request: {"order_id":"GC_70599208","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT71653","reqId":"G36617870","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-10-08 20:54:55 | rugift_get_evc
+Request: {"order_id":"GC_70599208","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"200","receiptNo":"GIFT71653","reqId":"G36617870","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-10-08 20:54:56 | cashfree_refund
+Request: {"refund_amount":195,"refund_id":"RF1759937095","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114921300385,"cf_refund_id":"refund_1319529138","created_at":"2025-10-08T20:54:56+05:30","entity":"refund","metadata":null,"order_id":"GC_70599208","processed_at":null,"refund_amount":195.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1759937095","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-10-10 13:37:27 | rugift_get_evc
+Request: {"order_id":"GC_36187879","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"SwiggyMoneyVoucherT0dwUrNUHqrObclG","no_of_card":"1","amount":"250","receiptNo":"GIFT81658","reqId":"G85048098","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-10-10 13:37:28 | rugift_get_evc
+Request: {"order_id":"GC_36187879","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"SwiggyMoneyVoucherT0dwUrNUHqrObclG","no_of_card":"1","amount":"250","receiptNo":"GIFT81658","reqId":"G85048098","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"250.00","dealNo":"9886508813253940","getCardNo":"VOGRYFN83R46B9AD","getCardPin":"941627","getCardStatus":"A","getExpiryDate":"2026-04-03","receiptNo":"GIFT81658"}],"product_name":"Swiggy Money Voucher","voucher_name":"SwiggyMoneyVoucherT0dwUrNUHqrObclG"}]},"order_id":"VDGC_36187879","request_ref_no":"VDRucards6420251010133728","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-11-05 16:04:07 | rugift_get_evc
+Request: {"order_id":"GC_87959730","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"BlinkitVU4POJ5r18wHEspT","no_of_card":"1","amount":"250","receiptNo":"GIFT25420","reqId":"G47506704","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-05 16:04:09 | rugift_get_evc
+Request: {"order_id":"GC_87959730","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"BlinkitVU4POJ5r18wHEspT","no_of_card":"1","amount":"250","receiptNo":"GIFT25420","reqId":"G47506704","firstname":"varsha","lastname":"k","email":"varsha415jd@gmail.com","mobile_no":"7767667666","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"data":{"brand_details":[{"items":[{"balanceTotal":"250.00","dealNo":"4665955189528677","getCardNo":"GYF250ABY6945ZBY","getCardPin":"","getCardStatus":"A","getExpiryDate":"2026-04-26","receiptNo":"GIFT25420"}],"product_name":"Blinkit","voucher_name":"BlinkitVU4POJ5r18wHEspT"}]},"order_id":"VDGC_87959730","request_ref_no":"VDRucards6420251105160408","responseCode":"0","responseMsg":"APPROVAL"}
+
+HTTP Code: 200
+-----------------------------
+2025-11-06 01:09:24 | rugift_get_evc
+Request: {"order_id":"GC_15166352","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBUBER001","no_of_card":"1","amount":"10","receiptNo":"GIFT60442","reqId":"G37005995","firstname":"Riya","lastname":"k","email":"varshakatheria0415@gmail.com","mobile_no":"6755787788","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-06 01:09:25 | rugift_get_evc
+Request: {"order_id":"GC_15166352","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBUBER001","no_of_card":"1","amount":"10","receiptNo":"GIFT60442","reqId":"G37005995","firstname":"Riya","lastname":"k","email":"varshakatheria0415@gmail.com","mobile_no":"6755787788","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-11-06 01:09:26 | cashfree_refund
+Request: {"refund_amount":10,"refund_id":"RF1762371565","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114922133687,"cf_refund_id":"refund_1319539444","created_at":"2025-11-06T01:09:26+05:30","entity":"refund","metadata":null,"order_id":"GC_15166352","processed_at":null,"refund_amount":10.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1762371565","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-11-06 01:51:14 | rugift_get_evc
+Request: {"order_id":"GC_40402131","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBNYKA006","no_of_card":"1","amount":"10","receiptNo":"GIFT32864","reqId":"G96466158","firstname":"Riya","lastname":"k","email":"varshakatheria0415@gmail.com","mobile_no":"6755787788","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-06 01:51:15 | rugift_get_evc
+Request: {"order_id":"GC_40402131","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBNYKA006","no_of_card":"1","amount":"10","receiptNo":"GIFT32864","reqId":"G96466158","firstname":"Riya","lastname":"k","email":"varshakatheria0415@gmail.com","mobile_no":"6755787788","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-11-06 01:51:16 | cashfree_refund
+Request: {"refund_amount":10,"refund_id":"RF1762374075","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114922133870,"cf_refund_id":"refund_1319539445","created_at":"2025-11-06T01:51:16+05:30","entity":"refund","metadata":null,"order_id":"GC_40402131","processed_at":null,"refund_amount":10.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1762374075","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-11-06 10:13:50 | rugift_get_evc
+Request: {"order_id":"GC_41657837","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBNYKA006","no_of_card":"1","amount":"10","receiptNo":"GIFT24240","reqId":"G22944464","firstname":"Riya","lastname":"k","email":"varshakatheria0415@gmail.com","mobile_no":"6755787788","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-06 10:13:51 | rugift_get_evc
+Request: {"order_id":"GC_41657837","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBNYKA006","no_of_card":"1","amount":"10","receiptNo":"GIFT24240","reqId":"G22944464","firstname":"Riya","lastname":"k","email":"varshakatheria0415@gmail.com","mobile_no":"6755787788","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-11-06 10:13:52 | cashfree_refund
+Request: {"refund_amount":10,"refund_id":"RF1762404231","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":5114922155523,"cf_refund_id":"refund_1319539484","created_at":"2025-11-06T10:13:52+05:30","entity":"refund","metadata":null,"order_id":"GC_41657837","processed_at":null,"refund_amount":10.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1762404231","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-11-06 16:35:10 | rugift_get_evc
+Request: {"order_id":"GC_70469642","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"SwiggyMoneyVoucherT0dwUrNUHqrObclG","no_of_card":"1","amount":"250","receiptNo":"GIFT54517","reqId":"G19530496","firstname":"Vinay Basundhara","lastname":"k","email":"BASUNDHARAV@GMAIL.COM","mobile_no":"9810205042","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-06 16:35:10 | rugift_get_evc
+Request: {"order_id":"GC_70469642","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"SwiggyMoneyVoucherT0dwUrNUHqrObclG","no_of_card":"1","amount":"250","receiptNo":"GIFT54517","reqId":"G19530496","firstname":"Vinay Basundhara","lastname":"k","email":"BASUNDHARAV@GMAIL.COM","mobile_no":"9810205042","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-11-06 16:35:11 | cashfree_refund
+Request: {"refund_amount":250,"refund_id":"RF1762427110","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":4546019226,"cf_refund_id":"refund_100395410","created_at":"2025-11-06T16:35:11+05:30","entity":"refund","metadata":null,"order_id":"GC_70469642","processed_at":null,"refund_amount":250.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1762427110","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-11-06 17:39:26 | rugift_get_evc
+Request: {"order_id":"GC_09390352","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBUBER001","no_of_card":"1","amount":"100","receiptNo":"GIFT17384","reqId":"G42206392","firstname":"Vinay Basundhara","lastname":"k","email":"BASUNDHARAV@GMAIL.COM","mobile_no":"9810205042","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-06 17:39:27 | rugift_get_evc
+Request: {"order_id":"GC_09390352","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBUBER001","no_of_card":"1","amount":"100","receiptNo":"GIFT17384","reqId":"G42206392","firstname":"Vinay Basundhara","lastname":"k","email":"BASUNDHARAV@GMAIL.COM","mobile_no":"9810205042","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"api_failed to Get Response","success":false}
+
+HTTP Code: 400
+-----------------------------
+2025-11-06 17:39:28 | cashfree_refund
+Request: {"refund_amount":100,"refund_id":"RF1762430967","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":4546277154,"cf_refund_id":"refund_100424049","created_at":"2025-11-06T17:39:27+05:30","entity":"refund","metadata":null,"order_id":"GC_09390352","processed_at":null,"refund_amount":100.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1762430967","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-11-15 17:15:25 | rugift_get_evc
+Request: {"order_id":"GC_70782284","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"BOMBAYSHAVINGCOMPANYwJ8oJkpQ72FVGJGd","no_of_card":"1","amount":"500","receiptNo":"GIFT86826","reqId":"G27064673","firstname":"Vinay Basundhara","lastname":"k","email":"BASUNDHARAV@GMAIL.COM","mobile_no":"9810205042","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-11-15 17:15:26 | rugift_get_evc
+Request: {"order_id":"GC_70782284","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"BOMBAYSHAVINGCOMPANYwJ8oJkpQ72FVGJGd","no_of_card":"1","amount":"500","receiptNo":"GIFT86826","reqId":"G27064673","firstname":"Vinay Basundhara","lastname":"k","email":"BASUNDHARAV@GMAIL.COM","mobile_no":"9810205042","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2025-11-15 17:15:27 | cashfree_refund
+Request: {"refund_amount":400,"refund_id":"RF1763207126","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":4582864853,"cf_refund_id":"refund_102534533","created_at":"2025-11-15T17:15:27+05:30","entity":"refund","metadata":null,"order_id":"GC_70782284","processed_at":null,"refund_amount":400.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1763207126","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2025-12-09 15:49:09 | rugift_get_evc
+Request: {"order_id":"GC_54697027","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"10000","receiptNo":"GIFT73327","reqId":"G42230109","firstname":"","lastname":"k","email":"","mobile_no":"","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2025-12-09 15:49:10 | rugift_get_evc
+Request: {"order_id":"GC_54697027","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"EGCGBZPT001","no_of_card":"1","amount":"10000","receiptNo":"GIFT73327","reqId":"G42230109","firstname":"","lastname":"k","email":"","mobile_no":"","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+Error: Unsupported HTTP/1 subversion in response
+-----------------------------
+2025-12-09 15:49:10 | cashfree_refund
+Request: {"refund_amount":10,"refund_id":"RF1765275550","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":4689153306,"cf_refund_id":"refund_106298459","created_at":"2025-12-09T15:49:10+05:30","entity":"refund","metadata":null,"order_id":"GC_54697027","processed_at":null,"refund_amount":10.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1765275550","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------
+2026-01-30 09:46:20 | rugift_get_evc
+Request: {"order_id":"GC_63681729","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"RelianceSmartPointdNDeroKVWAJMpADf","no_of_card":"1","amount":"1000","receiptNo":"GIFT51777","reqId":"G57961194","firstname":"Ashokbhai","lastname":"k","email":"ashokbhai00228@gmail.com","mobile_no":"7439243496","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: 
+-----------------------------
+2026-01-30 09:46:21 | rugift_get_evc
+Request: {"order_id":"GC_63681729","client_id":"hawkeyepaymentssolutionsllp@144846","sku_code":"RelianceSmartPointdNDeroKVWAJMpADf","no_of_card":"1","amount":"1000","receiptNo":"GIFT51777","reqId":"G57961194","firstname":"Ashokbhai","lastname":"k","email":"ashokbhai00228@gmail.com","mobile_no":"7439243496","address":"Golf City","city":"gurgaon","state":"haryana","country":"IN","pincode":"110002","curr":"356"}
+Encrypted Response: {"error":"Amount exceeded Please Check Card Pools","success":false}
+
+HTTP Code: 401
+-----------------------------
+2026-01-30 09:46:22 | cashfree_refund
+Request: {"refund_amount":990,"refund_id":"RF1769746581","refund_note":"Card not approved"}
+Encrypted Response: {"cf_payment_id":4917402066,"cf_refund_id":"refund_113092273","created_at":"2026-01-30T09:46:21+05:30","entity":"refund","metadata":null,"order_id":"GC_63681729","processed_at":null,"refund_amount":990.00,"refund_arn":null,"refund_charge":0.00,"refund_currency":"INR","refund_id":"RF1769746581","refund_mode":"NORMAL","refund_note":"Card not approved","refund_speed":{"requested":"STANDARD","accepted":"STANDARD","processed":null,"message":null},"refund_splits":[],"refund_status":"PENDING","refund_type":"MERCHANT_INITIATED","status_description":"In Progress"}
+
+-----------------------------

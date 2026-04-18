@@ -1,0 +1,74 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.invoice_box {
+    position: relative;
+    /* border: 2px solid #ec008c; */
+    /* width: 800px; */
+    /* height: 1200px; */
+    padding: 10px;
+}
+
+.invoice_box {
+    /* background-image: url(footer.jpg); */
+    background-position: bottom;
+    background-repeat: no-repeat;
+}
+
+.table tr td {
+    vertical-align: top;
+}
+
+.table-order-user {
+    width: 100%;
+    padding: 5px 0 5px 40px;
+}
+
+.table-th-head {
+    font-size: 20px;
+    text-transform: capitalize;
+    padding-bottom: 10px;
+    color:#00BF63;
+}
+
+.table-order-user tr th {
+    text-align: left;
+}
+ 
+.pro-details tr td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid;
+}
+ 
+.table-amount tr td {
+    text-align: left;
+}
+
+.table-amount tr th {
+    text-align: left;
+}
+
+.pro-table-div {
+    background-color: #c1ff72;
+    width: 95%;
+    margin: 10px 20px 0 20px;
+}
+
+.pro-table-div thead tr th {
+    background-color: #00BF63;
+}
+
+.font-13 {
+    font-size: 13px;
+}
+ 
+ 
